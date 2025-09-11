@@ -40,24 +40,24 @@ A avaliação final dos modelos no conjunto de teste resultou nas seguintes acur
 
 ||precision|recall|f1-score|support|
 |---|----|----|----|---|
-   def_front|       0.87|      0.92|      0.89|       453|
-   ok_front|       0.84|      0.76|      0.80|       262|
+   def_front|       0.91|      0.85|      0.88|       453|
+   ok_front|       0.77|      0.86|      0.82|       262|
    **accuracy**|       -    |     -      |     **0.86**|       715|
-   **macro avg**|       **0.86**|      **0.84**|      **0.85**|       715|
+   **macro avg**|       **0.84**|      **0.86**|      **0.85**|       715|
 **weighted avg**|       **0.86**|      **0.86**|      **0.86**|       715| 
 
 <br>
 
 
-- **Transfer Learning (ResNet50):** **95%**
+- **Transfer Learning (ResNet50):** **96%**
 
 ||precision|recall|f1-score|support|
 |---|----|----|----|---|
-   def_front|       0.93|      0.99|      0.96|       453|
-   ok_front|       0.98|      0.87|      0.92|       262|
-   **accuracy**|       -    |     -      |     **0.95**|       715|
-   **macro avg**|       **0.95**|      **0.93**|      **0.94**|       715|
-**weighted avg**|       **0.95**|      **0.95**|      **0.94**|       715| 
+   def_front|       0.95|      0.99|      0.97|       453|
+   ok_front|       0.98|      0.90|      0.94|       262|
+   **accuracy**|       -    |     -      |     **0.96**|       715|
+   **macro avg**|       **0.96**|      **0.95**|      **0.95**|       715|
+**weighted avg**|       **0.96**|      **0.96**|      **0.96**|       715| 
 
 
 <br>
@@ -75,5 +75,5 @@ A avaliação final dos modelos no conjunto de teste resultou nas seguintes acur
 
 ## Conclusão
 **A estratégia de utilizar Transfer Learning se mostrou eficiente. Os resultados obtidos demonstram que a estratégia de transfer learning com a arquitetura ResNet50 foi bastante eficaz, alcançando uma acurácia de 95% nos dados de validação.**
-**Avaliando os demais resultados da ResNet50, vimos que um bom valor de f1-score para peças defeituosas mostrou que o código apresentou boa identificação de defeitos. Um ponto de atenção é o recall de 0.87 para peças OK, o que indica que o modelo pode classificar mais peças OK como peças defeituosas**
+**Avaliando os demais resultados da ResNet50, vimos que um bom valor de f1-score para peças defeituosas mostrou que o código apresentou boa identificação de defeitos. Um ponto de comentário é o recall de 0.90 para peças OK, o que indica que o modelo pode classificar mais peças OK como peças defeituosas**
 
